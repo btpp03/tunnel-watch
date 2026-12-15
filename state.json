@@ -82,8 +82,8 @@
   },
   "de6278ed-8bc3-44da-99b9-d5628cc049b1": {
    "name": "firefox-godlike",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "bd04b702-ccf8-404f-8de3-dfc408437c5f": {
    "name": "g-n07",
@@ -132,6 +132,11 @@
   },
   "abba5d2a-5386-4d44-810b-9028fa2789b8": {
    "name": "idx-btpp04",
+   "up": true,
+   "status": "healthy"
+  },
+  "a354792e-126a-4263-8c1c-fe74becb4d02": {
+   "name": "klp-cl-node",
    "up": true,
    "status": "healthy"
   },
@@ -252,8 +257,8 @@
   },
   "d473193f-4b87-4e4c-9a83-85af8c02bbd4": {
    "name": "vnc-btpp03",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "0e040beb-551a-425b-a4c9-47a5f3417da2": {
    "name": "vnc-skane",
@@ -282,8 +287,8 @@
   }
  },
  "summary": {
-  "total": 56,
-  "up": 26,
-  "down": 30
+  "total": 57,
+  "up": 29,
+  "down": 28
  }
 }
