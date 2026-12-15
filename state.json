@@ -92,8 +92,8 @@
   },
   "a7078197-5029-4d5a-9f00-b950233864de": {
    "name": "godlike-two",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "e1cac0f4-c639-44b6-b20c-1b6edd5e5993": {
    "name": "hiden",
@@ -283,7 +283,7 @@
  },
  "summary": {
   "total": 56,
-  "up": 27,
-  "down": 29
+  "up": 26,
+  "down": 30
  }
 }
