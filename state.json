@@ -70,6 +70,11 @@
    "up": false,
    "status": "down"
   },
+  "791dd485-3087-4b47-889b-4a4d26164e55": {
+   "name": "cranecc",
+   "up": false,
+   "status": "inactive"
+  },
   "d3264690-6c4a-40f4-9836-5ebb63efea9b": {
    "name": "deepseek-claw-btpp",
    "up": true,
@@ -287,8 +292,8 @@
   }
  },
  "summary": {
-  "total": 57,
+  "total": 58,
   "up": 29,
-  "down": 28
+  "down": 29
  }
 }
