@@ -142,8 +142,8 @@
   },
   "a354792e-126a-4263-8c1c-fe74becb4d02": {
    "name": "klp-cl-node",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "e7ccbdba-5d0d-4ed1-a345-3276a66b9faa": {
    "name": "koyeb-33",
@@ -293,7 +293,7 @@
  },
  "summary": {
   "total": 58,
-  "up": 29,
-  "down": 29
+  "up": 28,
+  "down": 30
  }
 }
