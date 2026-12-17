@@ -152,8 +152,8 @@
   },
   "abba5d2a-5386-4d44-810b-9028fa2789b8": {
    "name": "idx-btpp04",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "a354792e-126a-4263-8c1c-fe74becb4d02": {
    "name": "klp-cl-node",
@@ -308,7 +308,7 @@
  },
  "summary": {
   "total": 61,
-  "up": 28,
-  "down": 33
+  "up": 29,
+  "down": 32
  }
 }
