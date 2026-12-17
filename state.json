@@ -85,6 +85,16 @@
    "up": false,
    "status": "down"
   },
+  "c0a7b456-e87a-4bce-878a-4435c54115ea": {
+   "name": "edge-relay",
+   "up": false,
+   "status": "inactive"
+  },
+  "f8ef3609-ff14-4a24-91a5-7e401c2b0e3b": {
+   "name": "edge-relay-12170308",
+   "up": true,
+   "status": "healthy"
+  },
   "de6278ed-8bc3-44da-99b9-d5628cc049b1": {
    "name": "firefox-godlike",
    "up": true,
@@ -292,8 +302,8 @@
   }
  },
  "summary": {
-  "total": 58,
-  "up": 28,
-  "down": 30
+  "total": 60,
+  "up": 29,
+  "down": 31
  }
 }
