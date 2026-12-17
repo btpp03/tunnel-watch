@@ -92,13 +92,18 @@
   },
   "f8ef3609-ff14-4a24-91a5-7e401c2b0e3b": {
    "name": "edge-relay-12170308",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "de6278ed-8bc3-44da-99b9-d5628cc049b1": {
    "name": "firefox-godlike",
    "up": true,
    "status": "healthy"
+  },
+  "7395b674-ccf9-4f23-adbb-4b07144de6f3": {
+   "name": "fmch-vnc",
+   "up": false,
+   "status": "inactive"
   },
   "bd04b702-ccf8-404f-8de3-dfc408437c5f": {
    "name": "g-n07",
@@ -302,8 +307,8 @@
   }
  },
  "summary": {
-  "total": 60,
-  "up": 29,
-  "down": 31
+  "total": 61,
+  "up": 28,
+  "down": 33
  }
 }
