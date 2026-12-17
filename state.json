@@ -2,8 +2,8 @@
  "tunnels": {
   "5d4c76ae-9dd0-400e-b449-8941d714191f": {
    "name": "Levyathan-nice",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "2e51679b-8d39-4228-99ae-cbdbe598154d": {
    "name": "N1",
@@ -308,7 +308,7 @@
  },
  "summary": {
   "total": 61,
-  "up": 30,
-  "down": 31
+  "up": 29,
+  "down": 32
  }
 }
