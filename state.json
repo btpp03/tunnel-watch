@@ -97,8 +97,8 @@
   },
   "de6278ed-8bc3-44da-99b9-d5628cc049b1": {
    "name": "firefox-godlike",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "7395b674-ccf9-4f23-adbb-4b07144de6f3": {
    "name": "fmch-vnc",
@@ -282,8 +282,8 @@
   },
   "d473193f-4b87-4e4c-9a83-85af8c02bbd4": {
    "name": "vnc-btpp03",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "0e040beb-551a-425b-a4c9-47a5f3417da2": {
    "name": "vnc-skane",
@@ -313,7 +313,7 @@
  },
  "summary": {
   "total": 62,
-  "up": 29,
-  "down": 33
+  "up": 27,
+  "down": 35
  }
 }
