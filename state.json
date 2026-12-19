@@ -102,8 +102,8 @@
   },
   "7395b674-ccf9-4f23-adbb-4b07144de6f3": {
    "name": "fmch-vnc",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "bd04b702-ccf8-404f-8de3-dfc408437c5f": {
    "name": "g-n07",
@@ -313,7 +313,7 @@
  },
  "summary": {
   "total": 62,
-  "up": 28,
-  "down": 34
+  "up": 27,
+  "down": 35
  }
 }
