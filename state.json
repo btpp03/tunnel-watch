@@ -192,8 +192,8 @@
   },
   "a3278f67-e157-4b71-89d6-2dbdd1d56b2f": {
    "name": "modal",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "b7ee6780-db7a-45d7-936f-521b81aa2d46": {
    "name": "muse-nice-exeone",
@@ -323,7 +323,7 @@
  },
  "summary": {
   "total": 64,
-  "up": 30,
-  "down": 34
+  "up": 29,
+  "down": 35
  }
 }
