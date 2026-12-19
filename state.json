@@ -280,6 +280,11 @@
    "up": true,
    "status": "healthy"
   },
+  "924ca675-c50b-4427-84a9-786d81bfe40d": {
+   "name": "solare-sg-01",
+   "up": true,
+   "status": "healthy"
+  },
   "7c2406af-254f-420c-b0a9-5fd80cb48e11": {
    "name": "ssh-ascs",
    "up": false,
@@ -322,8 +327,8 @@
   }
  },
  "summary": {
-  "total": 64,
-  "up": 29,
+  "total": 65,
+  "up": 30,
   "down": 35
  }
 }
