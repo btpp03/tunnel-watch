@@ -242,8 +242,8 @@
   },
   "c325489d-a597-48c8-a659-579294f3adae": {
    "name": "pella-btpp",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "b958e039-ed8f-4eb8-bacd-99b9c161c7c9": {
    "name": "phala",
@@ -328,7 +328,7 @@
  },
  "summary": {
   "total": 65,
-  "up": 30,
-  "down": 35
+  "up": 29,
+  "down": 36
  }
 }
