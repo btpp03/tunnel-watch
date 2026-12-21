@@ -62,8 +62,8 @@
   },
   "dd9a4944-9efe-4f73-bcdc-a57fc02bedd5": {
    "name": "claimzode-exetwo",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "1d3eae9d-8432-48cf-8f2e-63a3baa8e273": {
    "name": "cloadynezha",
@@ -97,8 +97,8 @@
   },
   "de6278ed-8bc3-44da-99b9-d5628cc049b1": {
    "name": "firefox-godlike",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "7395b674-ccf9-4f23-adbb-4b07144de6f3": {
    "name": "fmch-vnc",
@@ -157,8 +157,8 @@
   },
   "abba5d2a-5386-4d44-810b-9028fa2789b8": {
    "name": "idx-btpp04",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "a354792e-126a-4263-8c1c-fe74becb4d02": {
    "name": "klp-cl-node",
@@ -177,8 +177,8 @@
   },
   "920109d1-d749-4fba-9f62-35992f21a1c5": {
    "name": "magpie-exetwo",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "f599ba8e-4034-4ad2-a448-5a8e7277ee25": {
    "name": "mb1-moonbase",
@@ -297,8 +297,8 @@
   },
   "d473193f-4b87-4e4c-9a83-85af8c02bbd4": {
    "name": "vnc-btpp03",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "0e040beb-551a-425b-a4c9-47a5f3417da2": {
    "name": "vnc-skane",
@@ -328,7 +328,7 @@
  },
  "summary": {
   "total": 65,
-  "up": 32,
-  "down": 33
+  "up": 29,
+  "down": 36
  }
 }
