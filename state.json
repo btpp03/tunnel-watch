@@ -187,8 +187,8 @@
   },
   "fc13dd2e-f12b-49bb-bb02-c3ec8b3f418f": {
    "name": "mchosting",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "a3278f67-e157-4b71-89d6-2dbdd1d56b2f": {
    "name": "modal",
@@ -328,7 +328,7 @@
  },
  "summary": {
   "total": 65,
-  "up": 32,
-  "down": 33
+  "up": 31,
+  "down": 34
  }
 }
