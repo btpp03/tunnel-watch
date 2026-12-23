@@ -12,13 +12,13 @@
   },
   "71f74c06-c706-48e4-934f-ca94df985c2c": {
    "name": "acl",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "bb447a50-6262-46c9-a763-7849cf363975": {
    "name": "acl-2",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "27413aab-07c3-4a8d-a8e7-a5a7dfae8dbb": {
    "name": "agnet2api-aws",
@@ -328,7 +328,7 @@
  },
  "summary": {
   "total": 65,
-  "up": 33,
-  "down": 32
+  "up": 31,
+  "down": 34
  }
 }
