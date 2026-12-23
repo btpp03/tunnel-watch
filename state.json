@@ -147,8 +147,8 @@
   },
   "1577c24c-12cd-49cc-a4b8-965a0bf73bc5": {
    "name": "hz3-node",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "0b746db2-52cb-41b6-8c08-37633a675541": {
    "name": "icehost",
@@ -328,7 +328,7 @@
  },
  "summary": {
   "total": 65,
-  "up": 34,
-  "down": 31
+  "up": 33,
+  "down": 32
  }
 }
