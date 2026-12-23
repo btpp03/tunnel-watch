@@ -32,8 +32,8 @@
   },
   "805e3dc6-7542-4cab-93e1-6ad5aeccd72c": {
    "name": "ascs",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "091c5818-e2a0-41c8-9a69-70ea0667ceaf": {
    "name": "basicdeploy",
@@ -287,8 +287,8 @@
   },
   "7c2406af-254f-420c-b0a9-5fd80cb48e11": {
    "name": "ssh-ascs",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "63b96cec-d6f1-49c1-b70e-ca5314e89117": {
    "name": "trae-claw-btpp",
@@ -328,7 +328,7 @@
  },
  "summary": {
   "total": 65,
-  "up": 31,
-  "down": 34
+  "up": 29,
+  "down": 36
  }
 }
