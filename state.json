@@ -47,8 +47,8 @@
   },
   "3ee5a51b-a456-4271-8c55-73b7628ebc59": {
    "name": "botkeep-n10",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "7cfe3a10-a67f-4343-99af-d1e60e2d52c3": {
    "name": "canner-nz",
@@ -328,7 +328,7 @@
  },
  "summary": {
   "total": 65,
-  "up": 33,
-  "down": 32
+  "up": 34,
+  "down": 31
  }
 }
