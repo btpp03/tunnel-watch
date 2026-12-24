@@ -47,8 +47,8 @@
   },
   "3ee5a51b-a456-4271-8c55-73b7628ebc59": {
    "name": "botkeep-n10",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "7cfe3a10-a67f-4343-99af-d1e60e2d52c3": {
    "name": "canner-nz",
@@ -97,8 +97,8 @@
   },
   "de6278ed-8bc3-44da-99b9-d5628cc049b1": {
    "name": "firefox-godlike",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "7395b674-ccf9-4f23-adbb-4b07144de6f3": {
    "name": "fmch-vnc",
@@ -302,8 +302,8 @@
   },
   "d473193f-4b87-4e4c-9a83-85af8c02bbd4": {
    "name": "vnc-btpp03",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "0e040beb-551a-425b-a4c9-47a5f3417da2": {
    "name": "vnc-skane",
@@ -333,7 +333,7 @@
  },
  "summary": {
   "total": 66,
-  "up": 28,
-  "down": 38
+  "up": 27,
+  "down": 39
  }
 }
