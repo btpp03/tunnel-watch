@@ -92,8 +92,8 @@
   },
   "f8ef3609-ff14-4a24-91a5-7e401c2b0e3b": {
    "name": "edge-relay-12170308",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "de6278ed-8bc3-44da-99b9-d5628cc049b1": {
    "name": "firefox-godlike",
@@ -333,7 +333,7 @@
  },
  "summary": {
   "total": 66,
-  "up": 30,
-  "down": 36
+  "up": 31,
+  "down": 35
  }
 }
