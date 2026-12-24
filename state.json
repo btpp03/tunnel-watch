@@ -52,8 +52,8 @@
   },
   "7cfe3a10-a67f-4343-99af-d1e60e2d52c3": {
    "name": "canner-nz",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "02aef110-3f3b-4ebc-9f22-dc68f9ebc4c6": {
    "name": "circleci",
@@ -147,8 +147,8 @@
   },
   "1577c24c-12cd-49cc-a4b8-965a0bf73bc5": {
    "name": "hz3-node",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "0b746db2-52cb-41b6-8c08-37633a675541": {
    "name": "icehost",
