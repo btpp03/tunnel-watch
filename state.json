@@ -47,8 +47,8 @@
   },
   "3ee5a51b-a456-4271-8c55-73b7628ebc59": {
    "name": "botkeep-n10",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "7cfe3a10-a67f-4343-99af-d1e60e2d52c3": {
    "name": "canner-nz",
@@ -92,8 +92,8 @@
   },
   "f8ef3609-ff14-4a24-91a5-7e401c2b0e3b": {
    "name": "edge-relay-12170308",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "de6278ed-8bc3-44da-99b9-d5628cc049b1": {
    "name": "firefox-godlike",
@@ -159,6 +159,11 @@
    "name": "idx-btpp04",
    "up": true,
    "status": "healthy"
+  },
+  "eb0e48a4-2262-47f2-b5a6-99334ade962e": {
+   "name": "jf1",
+   "up": false,
+   "status": "inactive"
   },
   "a354792e-126a-4263-8c1c-fe74becb4d02": {
    "name": "klp-cl-node",
@@ -327,8 +332,8 @@
   }
  },
  "summary": {
-  "total": 65,
-  "up": 32,
-  "down": 33
+  "total": 66,
+  "up": 30,
+  "down": 36
  }
 }
