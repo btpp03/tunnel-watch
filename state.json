@@ -282,8 +282,8 @@
   },
   "5eb9352f-e652-4858-bece-8d7d692518be": {
    "name": "solare-ohjustf",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "924ca675-c50b-4427-84a9-786d81bfe40d": {
    "name": "solare-sg-01",
@@ -333,7 +333,7 @@
  },
  "summary": {
   "total": 66,
-  "up": 30,
-  "down": 36
+  "up": 29,
+  "down": 37
  }
 }
