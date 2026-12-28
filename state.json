@@ -182,8 +182,8 @@
   },
   "ba99f7ae-1750-4d85-9b20-edf8431b5f5b": {
    "name": "lxibe",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "920109d1-d749-4fba-9f62-35992f21a1c5": {
    "name": "magpie-exetwo",
@@ -275,6 +275,11 @@
    "up": false,
    "status": "down"
   },
+  "39bc73da-4ae6-45dc-9e39-86b95f9e315f": {
+   "name": "ryocloud",
+   "up": true,
+   "status": "healthy"
+  },
   "e02931dd-22a6-408d-a2bc-c5e2a6df7501": {
    "name": "sg1-codehost",
    "up": true,
@@ -337,8 +342,8 @@
   }
  },
  "summary": {
-  "total": 67,
-  "up": 27,
-  "down": 40
+  "total": 68,
+  "up": 29,
+  "down": 39
  }
 }
