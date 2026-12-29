@@ -287,8 +287,8 @@
   },
   "39bc73da-4ae6-45dc-9e39-86b95f9e315f": {
    "name": "ryocloud",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "e02931dd-22a6-408d-a2bc-c5e2a6df7501": {
    "name": "sg1-codehost",
@@ -353,7 +353,7 @@
  },
  "summary": {
   "total": 70,
-  "up": 28,
-  "down": 42
+  "up": 27,
+  "down": 43
  }
 }
