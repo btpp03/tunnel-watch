@@ -102,8 +102,8 @@
   },
   "2808f29b-9ce4-45b6-a665-f1fc68e5223d": {
    "name": "flx1-falix-mc2",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "7395b674-ccf9-4f23-adbb-4b07144de6f3": {
    "name": "fmch-vnc",
@@ -240,6 +240,11 @@
    "up": false,
    "status": "down"
   },
+  "d544abe0-f5a3-46ca-a56c-a6c15ee09ad9": {
+   "name": "ohjustf-sg",
+   "up": true,
+   "status": "healthy"
+  },
   "f0c5facb-9dda-4dd5-b66f-2406edfd248c": {
    "name": "opencode-muse",
    "up": true,
@@ -342,8 +347,8 @@
   }
  },
  "summary": {
-  "total": 68,
-  "up": 26,
-  "down": 42
+  "total": 69,
+  "up": 28,
+  "down": 41
  }
 }
