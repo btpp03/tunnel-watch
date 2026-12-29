@@ -210,6 +210,11 @@
    "up": false,
    "status": "down"
   },
+  "b26beb4d-e12a-4c48-bd72-0b52702183bf": {
+   "name": "nexa-sg2",
+   "up": true,
+   "status": "healthy"
+  },
   "e6e77319-aa37-4e1f-86d3-3c8633061366": {
    "name": "nezha-clawdi",
    "up": false,
@@ -302,8 +307,8 @@
   },
   "924ca675-c50b-4427-84a9-786d81bfe40d": {
    "name": "solare-sg-01",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "7c2406af-254f-420c-b0a9-5fd80cb48e11": {
    "name": "ssh-ascs",
@@ -347,8 +352,8 @@
   }
  },
  "summary": {
-  "total": 69,
+  "total": 70,
   "up": 28,
-  "down": 41
+  "down": 42
  }
 }
