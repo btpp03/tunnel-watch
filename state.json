@@ -182,8 +182,8 @@
   },
   "ba99f7ae-1750-4d85-9b20-edf8431b5f5b": {
    "name": "lxibe",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "920109d1-d749-4fba-9f62-35992f21a1c5": {
    "name": "magpie-exetwo",
@@ -307,8 +307,8 @@
   },
   "924ca675-c50b-4427-84a9-786d81bfe40d": {
    "name": "solare-sg-01",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "7c2406af-254f-420c-b0a9-5fd80cb48e11": {
    "name": "ssh-ascs",
@@ -353,7 +353,7 @@
  },
  "summary": {
   "total": 70,
-  "up": 29,
-  "down": 41
+  "up": 27,
+  "down": 43
  }
 }
