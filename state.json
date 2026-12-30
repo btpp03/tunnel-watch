@@ -182,8 +182,8 @@
   },
   "ba99f7ae-1750-4d85-9b20-edf8431b5f5b": {
    "name": "lxibe",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "920109d1-d749-4fba-9f62-35992f21a1c5": {
    "name": "magpie-exetwo",
@@ -353,7 +353,7 @@
  },
  "summary": {
   "total": 70,
-  "up": 28,
-  "down": 42
+  "up": 29,
+  "down": 41
  }
 }
