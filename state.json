@@ -47,8 +47,8 @@
   },
   "3ee5a51b-a456-4271-8c55-73b7628ebc59": {
    "name": "botkeep-n10",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "7cfe3a10-a67f-4343-99af-d1e60e2d52c3": {
    "name": "canner-nz",
@@ -162,8 +162,8 @@
   },
   "abba5d2a-5386-4d44-810b-9028fa2789b8": {
    "name": "idx-btpp04",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "eb0e48a4-2262-47f2-b5a6-99334ade962e": {
    "name": "jf1",
