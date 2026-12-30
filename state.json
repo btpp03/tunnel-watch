@@ -50,6 +50,11 @@
    "up": true,
    "status": "healthy"
   },
+  "284c1b64-1baa-4c99-bb89-fe47f3c89086": {
+   "name": "box3-1",
+   "up": true,
+   "status": "healthy"
+  },
   "7cfe3a10-a67f-4343-99af-d1e60e2d52c3": {
    "name": "canner-nz",
    "up": false,
@@ -352,8 +357,8 @@
   }
  },
  "summary": {
-  "total": 70,
-  "up": 28,
+  "total": 71,
+  "up": 29,
   "down": 42
  }
 }
