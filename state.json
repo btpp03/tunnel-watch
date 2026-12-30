@@ -102,8 +102,8 @@
   },
   "2808f29b-9ce4-45b6-a665-f1fc68e5223d": {
    "name": "flx1-falix-mc2",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "7395b674-ccf9-4f23-adbb-4b07144de6f3": {
    "name": "fmch-vnc",
@@ -353,7 +353,7 @@
  },
  "summary": {
   "total": 70,
-  "up": 29,
-  "down": 41
+  "up": 28,
+  "down": 42
  }
 }
