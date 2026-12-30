@@ -67,8 +67,8 @@
   },
   "dd9a4944-9efe-4f73-bcdc-a57fc02bedd5": {
    "name": "claimzode-exetwo",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "1d3eae9d-8432-48cf-8f2e-63a3baa8e273": {
    "name": "cloadynezha",
@@ -192,8 +192,8 @@
   },
   "920109d1-d749-4fba-9f62-35992f21a1c5": {
    "name": "magpie-exetwo",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "f599ba8e-4034-4ad2-a448-5a8e7277ee25": {
    "name": "mb1-moonbase",
@@ -358,7 +358,7 @@
  },
  "summary": {
   "total": 71,
-  "up": 29,
-  "down": 42
+  "up": 27,
+  "down": 44
  }
 }
