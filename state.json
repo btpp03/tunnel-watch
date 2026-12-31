@@ -217,8 +217,8 @@
   },
   "b26beb4d-e12a-4c48-bd72-0b52702183bf": {
    "name": "nexa-sg2",
-   "up": true,
-   "status": "healthy"
+   "up": false,
+   "status": "down"
   },
   "e6e77319-aa37-4e1f-86d3-3c8633061366": {
    "name": "nezha-clawdi",
@@ -358,7 +358,7 @@
  },
  "summary": {
   "total": 71,
-  "up": 29,
-  "down": 42
+  "up": 28,
+  "down": 43
  }
 }
