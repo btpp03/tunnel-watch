@@ -242,8 +242,8 @@
   },
   "f9f2dd02-7a37-4c83-950c-4664a993c8be": {
    "name": "njghosting",
-   "up": false,
-   "status": "down"
+   "up": true,
+   "status": "healthy"
   },
   "986718d0-20ff-47a7-9813-9f2ee04ac71c": {
    "name": "ohjustd-minebot",
@@ -358,7 +358,7 @@
  },
  "summary": {
   "total": 71,
-  "up": 26,
-  "down": 45
+  "up": 27,
+  "down": 44
  }
 }
